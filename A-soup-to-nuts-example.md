@@ -2,7 +2,10 @@ The input directory contains a set of nexus-formatted multisequence alignments f
 
 # Requirements
 IQTree
+
 Anaconda
+
+GNU Parallel
 
 * Run `conda env create -n ENVNAME --file conda-env.yml && conda activate ENVNAME` to create an anaconda environment with the python requirements.  
 * Run XX to construct gene trees and compute the (per-quartet) site concordance factors for each gene.
