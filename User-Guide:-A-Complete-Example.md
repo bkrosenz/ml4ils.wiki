@@ -7,7 +7,8 @@ Anaconda
 
 GNU Parallel
 
-* From the `eaxmple` directory, run `conda env create -n ENVNAME --file conda-env.yml && conda activate ENVNAME` to create an anaconda environment with the python requirements.  
+# Pipeline
+* From the `example` directory, run `conda env create -n ENVNAME --file conda-env.yml && conda activate ENVNAME` to create an anaconda environment with the python requirements.  
 * Run XX to construct gene trees and compute the (per-quartet) site concordance factors for each gene.
 * Run XX to extract quartets of species from the gene trees and generate the summary statistics; feature vectors will be generated for all quartets and stored in the HDF5-formatted file `summary_stats.hdf5`.
 * Run XX with input target value in the interval (0,1) to obtain the corresponding optimal threshold `thresh` for DNN-Class.
